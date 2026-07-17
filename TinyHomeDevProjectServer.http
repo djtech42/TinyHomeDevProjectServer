@@ -1,0 +1,18 @@
+@TinyHomeDevProjectServer_HostAddress = http://localhost:5107
+
+GET {{TinyHomeDevProjectServer_HostAddress}}/tasks/
+Accept: application/json
+
+GET {{TinyHomeDevProjectServer_HostAddress}}/tasks/{id}
+Accept: application/json
+
+POST {{TinyHomeDevProjectServer_HostAddress}}/tasks/
+Accept: application/json
+
+PUT {{TinyHomeDevProjectServer_HostAddress}}/tasks/{id}
+Accept: application/json
+
+DELETE {{TinyHomeDevProjectServer_HostAddress}}/tasks/{id}
+Accept: application/json
+
+###
